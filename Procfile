@@ -1,0 +1,1 @@
+web: gunicorn Vaxion.wsgi --log-file -
